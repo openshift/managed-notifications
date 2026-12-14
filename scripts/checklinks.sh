@@ -11,7 +11,8 @@ USER_AGENT="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Geck
 
 for file in $(find . -type f -not -path "./.git/*" -not -path "./.tekton/*" -print); do
     grep -shEo "(http|https)://[a-zA-Z0-9._~:/?#@!\$&'()*+,;=%-]*" "$file" | sort -u | while IFS= read -r URL; do
-        cleanurl=${URL%.}
+        cleanurl=${URL%[.,;:]}
+        [[ "$cleanurl" == *')' && "$cleanurl" != *'('* ]] && cleanurl=${cleanurl%)}
         requrl=${cleanurl%%#*}
 
         s=$(curl "$requrl" \
