@@ -3,9 +3,9 @@
     "service_name": "SREManualAction",
     "log_type": "cluster-lifecycle",
     "summary": "Action required: Installation failed due to a network misconfiguration",
-    "description": "Your cluster's installation is blocked by a networking misconfiguration. Please review the network configuration and try re-installing the cluster. For further information, refer to the OSD GCP network prerequisites: https://docs.redhat.com/en/documentation/openshift_dedicated/4/html-single/planning_your_environment/index#osd-gcp-psc-firewall-prerequisites_gcp-ccs.",
+    "description": "Your cluster's installation is blocked by a networking misconfiguration. Please review the network configuration and try re-installing the cluster. For further information, refer to the OSD GCP network prerequisites:  https://docs.redhat.com/en/documentation/openshift_dedicated/current/plan-osd_gcp_psc_firewall_prerequisites.",
     "internal_only": false,
     "doc_references": [
-      "https://docs.redhat.com/en/documentation/openshift_dedicated/4/html-single/planning_your_environment/index#osd-gcp-psc-firewall-prerequisites_gcp-ccs"
+      "https://docs.redhat.com/en/documentation/openshift_dedicated/current/plan-osd_gcp_psc_firewall_prerequisites"
     ]
 }
