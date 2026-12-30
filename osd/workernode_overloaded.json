@@ -3,7 +3,7 @@
   "service_name": "SREManualAction",
   "log_type": "capacity-management",
   "summary": "Action required: Cluster health impacted by missing resource limits",
-  "description": "Your cluster requires you to take action. Your cluster's worker node(s) do not have enough resources to run critical components. Affected worker node(s): ${NODELIST}. At the time of the issue, resource usage was ${RESOURCE_USAGE}. As a result, your cluster's operation may be impaired. Please ensure that your workloads have CPU and Memory limits set to avoid overcommitting the worker nodes, and consider either reducing application load or increasing worker nodes. For more information on managing resource consumption, please see https://docs.redhat.com/en/documentation/openshift_container_platform/5.0/optimize-quotas_resources_managed.",
+  "description": "Your cluster requires you to take action. Your cluster's worker node(s) do not have enough resources to run critical components. Affected worker node(s): ${NODELIST}. At the time of the issue, resource usage was ${RESOURCE_USAGE}. As a result, your cluster's operation may be impaired. Please ensure that your workloads have CPU and Memory limits set to avoid overcommitting the worker nodes, and consider either reducing application load or increasing worker nodes. For more information on managing resource consumption, please see https://docs.redhat.com/en/documentation/openshift_container_platform/5.0/administer-nodes_pods_understanding_requests_limits.",
   "internal_only": false,
   "doc_references": [
     "https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws/current/optimize-nodes_cluster_limit_ranges_about",
