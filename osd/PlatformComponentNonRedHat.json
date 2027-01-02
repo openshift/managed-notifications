@@ -3,8 +3,8 @@
   "service_name": "SREManualAction",
   "log_type": "cluster-configuration",
   "summary": "Platform component accessed by non-Red Hat SRE user",
-  "description": "A user on your system has accessed or modified a platform component, ${COMPONENT}, which is the responsibility of Red Hat SRE. Tampering with platform components can endanger SLAs. Please refer to https://docs.redhat.com/en/documentation/openshift_dedicated/4/html/introduction_to_openshift_dedicated/policies-and-service-definition#policy-responsibility-matrix.",
-  "doc_references": ["https://docs.redhat.com/en/documentation/openshift_dedicated/4/html/introduction_to_openshift_dedicated/policies-and-service-definition#policy-responsibility-matrix"],
+  "description": "A user on your system has accessed or modified a platform component, ${COMPONENT}, which is the responsibility of Red Hat SRE. Tampering with platform components can endanger SLAs. Please refer to https://docs.redhat.com/en/documentation/openshift_dedicated/current/discover-osd_understand_shared_responsibility_model#osd-understand-shared-responsibilities.",
+  "doc_references": ["https://docs.redhat.com/en/documentation/openshift_dedicated/current/discover-osd_understand_shared_responsibility_model#osd-understand-shared-responsibilities"],
   "internal_only": false,
   "_tags": [
     "sop_SplunkNonRedHatAccessCoreSecrets",

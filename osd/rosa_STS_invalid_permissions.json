@@ -3,8 +3,8 @@
   "service_name": "SREManualAction",
   "log_type": "cluster-access",
   "summary": "Installation blocked, action required",
-  "description": "Your ROSA STS cluster installation is blocked due to missing or insufficient privileges on the AWS account used to provision the cluster. Please review and validate the prerequisites required on your AWS account for the installation to succeed. For further information see the documentation: https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/4/html/prepare_your_environment/rosa-sts-ocm-role.",
-  "doc_references": ["https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/4/html/prepare_your_environment/rosa-sts-ocm-role"],
+  "description": "Your ROSA STS cluster installation is blocked due to missing or insufficient privileges on the AWS account used to provision the cluster. Please review and validate the prerequisites required on your AWS account for the installation to succeed. For further information see the documentation: https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/current/discover-rosa_classic_about_iam_resources#rosa-sts-ocm-roles-and-permissions.",
+  "doc_references": ["https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/current/discover-rosa_classic_about_iam_resources#rosa-sts-ocm-roles-and-permissions"],
   "internal_only": false,
   "_tags": [
     "t_config",

@@ -4,6 +4,6 @@
     "log_type": "cluster-security",
     "summary": "Important security update available",
     "description": "Your cluster has an important security update available. Details are available at ${ADVISORY_URL}.",
-    "doc_references": ["https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws/4/html/upgrading/index"],
+    "doc_references": ["https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws/current/upgrade-rosa_hcp_upgrade_a_cluster"],
     "internal_only": false
 }

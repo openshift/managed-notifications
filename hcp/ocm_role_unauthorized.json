@@ -6,7 +6,7 @@
   "description": "Your ROSA HCP cluster requires you to take action because your Red Hat organization is not authorized to access AWS account ${AWS_ACCOUNT_ID}. This prevents Red Hat SRE from performing required operations on your cluster, including the end-of-life upgrade to a supported OpenShift version. An administrator must run 'rosa create ocm-role' and 'rosa link ocm-role' for this AWS account. If an OCM role is already linked, verify that it still exists in AWS and that its trust policy allows Red Hat to assume it with your organization's external ID. Until this is resolved, Red Hat SRE cannot perform these operations, and a blocked end-of-life upgrade can leave your cluster on an unsupported version. See the documentation below for details.",
   "doc_references": [
     "https://access.redhat.com/articles/7137057",
-    "https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws/4/html/prepare_your_environment/rosa-hcp-prepare-iam-roles-resources#rosa-sts-about-ocm-role_prepare-role-resources"
+    "https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws/current/get_started-rosa_sts_ocm_role_creation_2"
   ],
   "internal_only": false
 }

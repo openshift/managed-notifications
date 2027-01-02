@@ -2,10 +2,10 @@
   "severity": "Important",
   "service_name": "SREManualAction",
   "summary": "Installation blocked: Proxy malfunction",
-  "description": "Your cluster's installation is blocked because the configured cluster-wide proxy is not properly initiating TLS handshakes for HTTPS connections. Please review your network and proxy configuration and retry cluster installation. Seet the following documentation for more details on cluster-wide proxies: https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/4/html/ovn-kubernetes_network_plugin/configuring-a-cluster-wide-proxy.",
+  "description": "Your cluster's installation is blocked because the configured cluster-wide proxy is not properly initiating TLS handshakes for HTTPS connections. Please review your network and proxy configuration and retry cluster installation. Seet the following documentation for more details on cluster-wide proxies: https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/current/networking-configure_a_cluster_wide_proxy_intro.",
   "log_type": "cluster-networking",
   "_tags": ["t_network", "t_install", "sop_ClusterProvisioningFailure"],
-  "doc_references": ["https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/4/html/ovn-kubernetes_network_plugin/configuring-a-cluster-wide-proxy", "https://docs.redhat.com/en/documentation/openshift_dedicated/4/html/ovn-kubernetes_network_plugin/configuring-a-cluster-wide-proxy"],
+  "doc_references": ["https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/current/networking-configure_a_cluster_wide_proxy_intro", "https://docs.redhat.com/en/documentation/openshift_dedicated/current/networking-configure_a_cluster_wide_proxy_intro"],
   "internal_only": false,
   "event_stream_id": ""
 }

@@ -3,6 +3,6 @@
     "service_name": "SREManualAction",
     "log_type": "cluster-configuration",
     "summary": "Action Required: Invalid ingress component route(s)",
-    "description": "One or more of your cluster's ingress component routes are misconfigured. Please review the ingress component routes configuration. For more information, see https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/4/html/tutorials/cloud-experts-update-component-routes.",
-    "doc_references": ["https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/4/html/tutorials/cloud-experts-update-component-routes"]
+    "description": "One or more of your cluster's ingress component routes are misconfigured. Please review the ingress component routes configuration. For more information, see https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/current/configure-rosa_classic_tutorial_update_component_routes_with_custom_domains_and_tls_2.",
+    "doc_references": ["https://docs.redhat.com/en/documentation/red_hat_openshift_service_on_aws_classic_architecture/current/configure-rosa_classic_tutorial_update_component_routes_with_custom_domains_and_tls_2"]
 }
